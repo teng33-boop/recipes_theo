@@ -1,1 +1,2 @@
-# recipes_theo
+# Repository for Recipes
+Favorite recipes for winter.
